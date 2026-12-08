@@ -19,6 +19,31 @@ Analisar os dados de RH de uma empresa fictícia com os seguintes objetivos:
 | `HR.LOCATIONS`         | Id do endereço, nome da rua, código postal, cidade, estado/província e id do país                                   | DIMENSÃO
 | `HR.REGIONS`         | Id e nome da região (continente)        | DIMENSÃO
 
+## Contexto de negócio
+
+A área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho para apoiar decisões do dia a dia. Esses dados ajudam a entender a estrutura da empresa, identificar padrões e apoiar análises simples que podem melhorar a gestão.
+
+## Desafio
+
+A equipe de análise foi chamada para estudar os dados de RH da empresa, com foco em funcionários, cargos, departamentos, salários e distribuição geográfica. O objetivo é entender melhor a distribuição dos salários, a relação entre cargos e departamentos e os padrões de remuneração por região.
+
+A equipe de RH precisa das seguintes informações:
+
+**Query 1 — Salário por Departamento e Cargo:**  
+Objetivo: analisar a distribuição de salários por departamento e cargo.  
+Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS e JOBS.
+
+**Query 2 — Funcionários por Região (com localização)**  
+Objetivo: analisar salários e distribuição geográfica (Cidade, Estado ou País).  
+Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS, LOCATIONS, COUNTRIES e REGIONS.
+
+## Perguntas de negócios
+
+1. Quais departamentos e cargos pagam os maiores salários? 
+2. A distribuição salarial entre os departamentos é diferente?
+2. E como é a distribuição salarial entre as localidades?
+3. Funcionários com salários mais altos permanecem mais tempo na empresa?
+
 
 
 
