@@ -11,11 +11,11 @@ Analisar os dados de RH de uma empresa fictícia com os seguintes objetivos:
 
 | Tabela        | Descrição                                      | Fato ou Dimensão |
 |---------------|------------------------------------------------|------------------|
-| `HR.COUNTRIES`| Nomes dos países onde a empresa tem funcionários| DIMENSÃO|
+| `HR.COUNTRIES`| Id e nomes dos países onde a empresa tem funcionários e id da região/continente| DIMENSÃO|
 | `HR.DEPARTMETS`      | Id e nome do departamento, id do gerente do departamento e id do endereço do departamento| DIMENSÃO                  |
 | `HR.EMPLOYEES`| Id, nome e sobrenome de cada funcionário, endereço de e-mail, telefone, data de contratação, id do cargo, salário, comissão percentual,  id do gerente e id do departamento     | FATO
 | `HR.JOBS`     | Id e nome do cargo, menor e maior salário do cargo       | DIMENSÃO
-| `HR.JOB_HISTORY` | Id do funcionário, data de início e data de fim, id do cargo e id do departamento                  |
+| `HR.JOB_HISTORY` | Id do funcionário, data de início e data de fim, id do cargo e id do departamento                  | FATO
 | `HR.LOCATIONS`         | Id do endereço, nome da rua, código postal, cidade, estado/província e id do país                                   | DIMENSÃO
 | `HR.REGIONS`         | Id e nome da região (continente)        | DIMENSÃO
 
@@ -41,8 +41,11 @@ Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS, LOCATIONS, COUN
 
 1. Quais departamentos e cargos pagam os maiores salários? 
 2. A distribuição salarial entre os departamentos é diferente?
-2. E como é a distribuição salarial entre as localidades?
-3. Funcionários com salários mais altos permanecem mais tempo na empresa?
+3. E como é a distribuição salarial entre as localidades? Quais pagam os maiores salários?
+4. Funcionários com salários mais altos permanecem mais tempo na empresa?
+5. Qual departamento tem maior representatividade no custo com folha salarial?
+6. Há departamentos, cargos ou funcionários com ganhos muito acima da média? 
+7. Quanto tempo um funcionário fica em média no mesmo cargo?
 
 
 
