@@ -1,11 +1,43 @@
 **Aluna:** Suzan Christoff | **Turma:** Visualização de Dados e Business Intelligence T4
 
+## Apresentação
+
+Este projeto tem como finalidade analisar uma base de dados de RH de uma empresa fictícia, com o intuito de compreender  de maneira mais aprofundada a distribuição salarial da empresa. Com isso, espera-se que as decisões relativas à promoções, reajustes, bônus e planos de cargos e salários deixem de depender apenas de percepções e passem a ser baseadas em dados confiáveis e organizados.
+
+## Contexto/problema de negócio
+
+Para tomar decisões relativas à promoções, reajustes, bônus e planos de cargos e salários, a área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho. Diante disso, 
+
+
+A área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho para apoiar decisões relativas à promoções, reajustes, bônus e planos de cargos e salários
+
+
+entender melhor a distribuição dos salários, a relação entre cargos e departamentos e os padrões de remuneração por região.
+
+
+
 ## Objetivos
 
-Analisar os dados de RH de uma empresa fictícia com os seguintes objetivos:
+1. Analisar a distribuição de salários por departamento e cargo, comparando média, mediana e desvio padrão.
+2. Analisar salários por cidade, estado, país e região
+3. Analisar distribuição geográfica
+4. Comparar médias salariais entre departamentos e cargos 
+5. Analisar mediana e desvio padrão para identificar assimetrias
+6. Identificar distorções internas(funcionários com salário muito menor ou maior do que os valores mínimo e máximo estabelecidos para o cargo)
+7. Analisar correlação entre remuneração e tempo de empresa
 
-1. Analisar a distribuição de salários por departamento e cargo. 
-2. Analisar salários e distribuição geográfica (Cidade, Estado ou País)
+## Perguntas de negócio a serem respondidas
+
+1. Quantos cargos e departamentos existem?
+2. Quais departamentos e cargos pagam os maiores salários? 
+2. A distribuição salarial entre os departamentos é diferente?
+3. Como é a distribuição salarial entre as localidades? Quais pagam os maiores salários?
+4. Salários mais altos têm relação com tempo de empresa?
+5. Qual departamento tem maior representatividade no custo com folha salarial?
+6. Há departamentos, cargos ou funcionários com ganhos muito acima da média? 
+7. Quanto tempo um funcionário fica em média no mesmo cargo?
+8. Em quais regiões estão concentrados os maiores custos com pessoal?
+
 
 ## Base de dados
 
@@ -23,29 +55,20 @@ Analisar os dados de RH de uma empresa fictícia com os seguintes objetivos:
 
 A área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho para apoiar decisões do dia a dia. Esses dados ajudam a entender a estrutura da empresa, identificar padrões e apoiar análises simples que podem melhorar a gestão.
 
-## Desafio
-
-A equipe de análise foi chamada para estudar os dados de RH da empresa, com foco em funcionários, cargos, departamentos, salários e distribuição geográfica. O objetivo é entender melhor a distribuição dos salários, a relação entre cargos e departamentos e os padrões de remuneração por região.
-
-A equipe de RH precisa das seguintes informações:
+## Consultas necessárias para o levantamento das informações
 
 **Query 1 — Salário por Departamento e Cargo:**  
 Objetivo: analisar a distribuição de salários por departamento e cargo.  
-Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS e JOBS.
 
-**Query 2 — Funcionários por Região (com localização)**  
+**Query 2 — Funcionários e Salários por Região (com localização)**  
 Objetivo: analisar salários e distribuição geográfica (Cidade, Estado ou País).  
-Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS, LOCATIONS, COUNTRIES e REGIONS.
 
-## Perguntas de negócios
+## Resultados e insights
 
-1. Quais departamentos e cargos pagam os maiores salários? 
-2. A distribuição salarial entre os departamentos é diferente?
-3. E como é a distribuição salarial entre as localidades? Quais pagam os maiores salários?
-4. Funcionários com salários mais altos permanecem mais tempo na empresa?
-5. Qual departamento tem maior representatividade no custo com folha salarial?
-6. Há departamentos, cargos ou funcionários com ganhos muito acima da média? 
-7. Quanto tempo um funcionário fica em média no mesmo cargo?
+
+
+
+
 
 
 
