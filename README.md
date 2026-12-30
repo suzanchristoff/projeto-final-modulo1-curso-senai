@@ -2,24 +2,16 @@
 
 ## Apresentação
 
-Este projeto tem como finalidade analisar uma base de dados de RH de uma empresa fictícia, com o intuito de compreender  de maneira mais aprofundada a distribuição salarial da empresa. Com isso, espera-se que as decisões relativas à promoções, reajustes, bônus e planos de cargos e salários deixem de depender apenas de percepções e passem a ser baseadas em dados confiáveis e organizados.
+Projeto de análise de dados de RH que tem como objetivo contribuir para que as decisões tomadas pelos gestores da área deixem de se basear apenas em percepções e passem a ser fundamentadas em dados confiáveis e organizados.
 
-## Contexto/problema de negócio
+## Contexto
 
-Para tomar decisões relativas à promoções, reajustes, bônus e planos de cargos e salários, a área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho. Diante disso, 
-
-
-A área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho para apoiar decisões relativas à promoções, reajustes, bônus e planos de cargos e salários
-
-
-entender melhor a distribuição dos salários, a relação entre cargos e departamentos e os padrões de remuneração por região.
-
-
+Diariamente, gestores de recursos humanos precisam tomar decisões relativas a promoções, reajustes, bônus e planos de cargos e salários. Para tanto, é fundamental que tenham à disposição dados atualizados e confiáveis sobre funcionários, cargos, departamentos, salários e locais de trabalho, a fim de que essas decisões possam ser tomadas em tempo hábil e com maior assertividade.
 
 ## Objetivos
 
-1. Analisar a distribuição de salários por departamento e cargo, comparando média, mediana e desvio padrão.
-2. Analisar salários por cidade, estado, país e região
+1. Entender melhor a distribuição dos salários, analisando a distribuição por departamento e cargo comparando média, mediana e desvio padrão.
+2. Analisar salários por cidade, estado, país e região, identificando padrões de remuneração
 3. Analisar distribuição geográfica
 4. Comparar médias salariais entre departamentos e cargos 
 5. Analisar mediana e desvio padrão para identificar assimetrias
@@ -50,10 +42,6 @@ entender melhor a distribuição dos salários, a relação entre cargos e depar
 | `HR.JOB_HISTORY` | Id do funcionário, data de início e data de fim, id do cargo e id do departamento                  | FATO
 | `HR.LOCATIONS`         | Id do endereço, nome da rua, código postal, cidade, estado/província e id do país                                   | DIMENSÃO
 | `HR.REGIONS`         | Id e nome da região (continente)        | DIMENSÃO
-
-## Contexto de negócio
-
-A área de Recursos Humanos precisa acompanhar informações sobre funcionários, cargos, departamentos, salários e locais de trabalho para apoiar decisões do dia a dia. Esses dados ajudam a entender a estrutura da empresa, identificar padrões e apoiar análises simples que podem melhorar a gestão.
 
 ## Consultas necessárias para o levantamento das informações
 
